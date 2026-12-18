@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Lunar Surface sample astrophotography placeholder">
+  <defs>
+    <radialGradient id="space" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#03050a"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="65%" stop-color="#e2e8f0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#03050a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonLit" x1="15%" y1="20%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <clipPath id="moonClip">
+      <circle cx="600" cy="400" r="215"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="url(#space)"/>
+  <circle cx="600" cy="400" r="300" fill="url(#moonGlow)"/>
+  <g clip-path="url(#moonClip)">
+    <circle cx="600" cy="400" r="215" fill="url(#moonLit)"/>
+    <!-- Maria (lunar seas) -->
+    <ellipse cx="535" cy="340" rx="78" ry="56" fill="#94a3b8" opacity="0.45"/>
+    <ellipse cx="620" cy="315" rx="52" ry="44" fill="#94a3b8" opacity="0.4"/>
+    <ellipse cx="555" cy="445" rx="68" ry="48" fill="#64748b" opacity="0.32"/>
+    <!-- Craters -->
+    <circle cx="645" cy="485" r="22" fill="#94a3b8" opacity="0.5"/>
+    <circle cx="645" cy="485" r="16" fill="#cbd5e1" opacity="0.45"/>
+    <circle cx="495" cy="395" r="14" fill="#64748b" opacity="0.45"/>
+    <circle cx="585" cy="380" r="11" fill="#64748b" opacity="0.35"/>
+    <!-- Waxing gibbous terminator shadow -->
+    <ellipse cx="755" cy="400" rx="145" ry="230" fill="#050814" opacity="0.92"/>
+  </g>
+  <!-- Background stars -->
+  <g fill="#f8fafc">
+    <circle cx="170" cy="150" r="1.4" opacity="0.8"/><circle cx="290" cy="270" r="1.1" opacity="0.65"/>
+    <circle cx="220" cy="560" r="1.6" opacity="0.85"/><circle cx="960" cy="180" r="1.5" opacity="0.8"/>
+    <circle cx="1040" cy="460" r="1.2" opacity="0.7"/><circle cx="920" cy="640" r="1.8" opacity="0.9"/>
+    <circle cx="380" cy="120" r="1.2" opacity="0.7"/><circle cx="840" cy="110" r="1.3" opacity="0.75"/>
+  </g>
+</svg>

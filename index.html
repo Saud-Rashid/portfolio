@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saud Ibne Rashid Rohan — Software, AI & Astrophotography</title>
+  <meta name="description" content="Portfolio of Saud Ibne Rashid Rohan — CSE student, Python & Web Developer, Hackathon National Finalist, and Astrophotographer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="top" aria-hidden="true"></div>
+  <!-- Live cosmic canvas background (respects prefers-reduced-motion) -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="nav-brand">Saud.dev</a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation"></nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light mode"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" hidden></nav>
+  </header>
+
+  <main id="app-main">
+    <!-- Hero -->
+    <section class="hero section" id="hero"></section>
+
+    <!-- Dynamic sections rendered in order by js/app.js from data/portfolio.js -->
+    <div id="sections-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footer-brand">Saud Ibne Rashid Rohan</strong>
+        <p class="footer-note" id="footer-note"></p>
+      </div>
+      <div class="footer-right">
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+        <span class="copyright" id="footer-year"></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-screen Lightbox for Astrophotography & Custom Galleries -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close gallery preview"
+      >
+        ✕
+      </button>
+
+      <div class="lightbox-media-wrap">
+        <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">‹</button>
+        <img id="lightbox-img" src="" alt="" />
+        <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next image">›</button>
+      </div>
+
+      <aside class="lightbox-meta">
+        <span class="badge" id="lightbox-category"></span>
+        <h3 id="lightbox-title"></h3>
+        <p class="lightbox-story" id="lightbox-story"></p>
+        <div class="lightbox-specs" id="lightbox-specs"></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    class="scroll-top-fab"
+    id="scroll-top-fab"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    ↑
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script defer src="data/portfolio.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
