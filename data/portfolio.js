@@ -81,7 +81,7 @@ window.PORTFOLIO_DATA = {
     title: "Engineering software with purpose, framing stories through light",
     paragraphs: [
       "I am a Computer Science & Engineering undergraduate at Varendra University (expected graduation: June 2029) with a primary focus on Python, modern web technologies (TypeScript, React, Next.js, Firebase), and practical AI/ML workflows.",
-      "Whether it is building store-and-forward offline health triage for low-bandwidth communities at a national hackathon, evaluating production AI model execution states at Craftly, or designing student-club platforms, I enjoy turning real constraints into working software.",
+      "Whether it is building store-and-forward offline health triage for low-bandwidth communities at a national hackathon, building AI-driven software as Founder of Morbious AI, or designing student-club platforms, I enjoy turning real constraints into working software.",
       "Outside software engineering, I am deeply drawn to photography, videography, video editing, and astrophotography — combining patience, technical precision, and post-processing craft under the night sky.",
     ],
     facts: [
@@ -265,15 +265,15 @@ window.PORTFOLIO_DATA = {
         tags: ["Web Maintenance", "Event Strategy", "Video Production"],
       },
       {
-        role: "Executive Officer",
-        organization: "Craftly",
-        period: "March 2026 – Present",
-        type: "Software & AI Systems",
+        role: "Founder",
+        organization: "Morbious AI",
+        period: "2026 – Present",
+        type: "AI & Software",
         bullets: [
-          "Review code and evaluate model execution states to locate logic bugs and performance bottlenecks in production systems.",
-          "Diagnose and fix issues in repositories for chatbot and image-processing models; assist with AI model training and evaluation via structured Git workflows.",
+          "Founded Morbious AI to design and build practical AI-powered software and automation tools.",
+          "Lead engineering, product architecture, and applied AI workflows from prototype to deployment.",
         ],
-        tags: ["Code Review", "Model Debugging", "Chatbots", "Image Processing", "Git"],
+        tags: ["Founder", "AI Systems", "Python", "Product Engineering"],
       },
       {
         role: "AI Training Contractor (Remote)",
